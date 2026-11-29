@@ -76,4 +76,4 @@ The package reproduces the controller, score corrections and the implemented sum
 
 If you use this software, cite Zihan Shen and Xiaodong Zhu, *Propagation of Expert-Score Offsets in Multi-Agent LLM Aggregation: Label-Free Recentring and Empirical Boundaries*, manuscript. See `CITATION.cff` for machine-readable citation metadata.
 
-This release candidate awaits the authors' confirmation of the software license.
+This repository is distributed under the MIT License (see LICENSE). The v1.0.0 release contains the core implementation, tests, and documentation; study-level summary inputs and original prediction records are not included.
