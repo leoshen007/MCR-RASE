@@ -1,18 +1,26 @@
+
 cff-version: 1.2.0
-message: "Please cite the manuscript when using this software in research."
-title: "MCR-RASE"
+message: "If you use this software, please cite it using the metadata below."
+title: "MCR-RASE: Mechanism-Conditioned Routing and Reliability-Aware Sarcasm Ensemble"
 type: software
-version: "1.0.0"
+
 authors:
-  - given-names: Zihan
-    family-names: Shen
-  - given-names: Xiaodong
-    family-names: Zhu
-preferred-citation:
-  type: unpublished
-  title: "Propagation of Expert-Score Offsets in Multi-Agent LLM Aggregation: Label-Free Recentring and Empirical Boundaries"
-  authors:
-    - given-names: Zihan
-      family-names: Shen
-    - given-names: Xiaodong
-      family-names: Zhu
+  - family-names: Shen
+    given-names: Zihan
+  - family-names: Zhu
+    given-names: Xiaodong
+
+version: "1.0.0"
+date-released: "2026-11-30"
+doi: "10.5281/zenodo.24657993"
+repository-code: "https://github.com/leoshen007/MCR-RASE"
+license: MIT
+
+keywords:
+  - "Multi-agent LLMs"
+  - "Expert Routing"
+  - "Sarcasm Detection"
+  - "Reliability-aware Ensemble"
+  - "Score Aggregation"
+  - "Signed Recentering Correction"
+  - "Reproducible Research"
