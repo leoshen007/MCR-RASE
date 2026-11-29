@@ -1,5 +1,7 @@
 # MCR-RASE
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24657993.svg)](https://doi.org/10.5281/zenodo.24657993)
+
 MCR-RASE (Mechanism-Conditioned Routing and Reliability-Aware Sarcasm Ensemble) is a research implementation of expert routing and score aggregation for sarcasm detection. The v1.0.0 candidate runs offline on supplied mechanism scores, reliability profiles and recorded expert scores.
 
 Given six mechanism relevance scores, the controller routes to the owners of the two highest-ranked mechanisms and fills the three-expert panel by reliability. It combines mechanism-conditioned reliability and expert confidence to weight the usable strengths, then applies the fixed threshold of 0.5. The global profile provides the fallback when mechanism evidence is zero.
@@ -74,6 +76,16 @@ Macro-F1 inputs use the 0–1 scale. Use `NOT_APPLICABLE` for an inapplicable gr
 
 The package reproduces the controller, score corrections and the implemented summary-statistics calculations given the required inputs. It contains no original LLM prediction-generation workflow or study inputs. `SOURCE_LINEAGE.csv` records source filenames, extracted definitions and SHA-256 fingerprints.
 
-If you use this software, cite Zihan Shen and Xiaodong Zhu, *Propagation of Expert-Score Offsets in Multi-Agent LLM Aggregation: Label-Free Recentring and Empirical Boundaries*, manuscript. See `CITATION.cff` for machine-readable citation metadata.
+## Citation
 
-This repository is distributed under the MIT License (see LICENSE). The v1.0.0 release contains the core implementation, tests, and documentation; study-level summary inputs and original prediction records are not included.
+If you use the MCR-RASE software, please cite the archived release:
+
+Shen, Z., & Zhu, X. (2026). *MCR-RASE: Mechanism-Conditioned Routing and Reliability-Aware Sarcasm Ensemble* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24657993
+
+For the associated methodological study, please cite:
+
+Shen, Z., & Zhu, X. *Propagation of Expert-Score Offsets in Multi-Agent LLM Aggregation: Label-Free Recentering and Empirical Boundaries*. Manuscript.
+
+See `CITATION.cff` for machine-readable software citation metadata.
+
+This repository is distributed under the MIT License (see `LICENSE`). The v1.0.0 release contains the core implementation, tests, and documentation; study-level summary inputs and original prediction records are not included.
