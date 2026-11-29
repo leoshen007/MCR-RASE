@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript when using this software in research."
+title: "MCR-RASE"
+type: software
+version: "1.0.0"
+authors:
+  - given-names: Zihan
+    family-names: Shen
+  - given-names: Xiaodong
+    family-names: Zhu
+preferred-citation:
+  type: unpublished
+  title: "Propagation of Expert-Score Offsets in Multi-Agent LLM Aggregation: Label-Free Recentring and Empirical Boundaries"
+  authors:
+    - given-names: Zihan
+      family-names: Shen
+    - given-names: Xiaodong
+      family-names: Zhu
